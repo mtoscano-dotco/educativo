@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceder — Aula Digital</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+<div class="login-container">
+    <div class="login-box">
+        <h2>Iniciar sesión</h2>
+
+        <form id="loginForm">
+            <label>Correo electrónico</label>
+            <input type="email" id="loginEmail" required>
+
+            <label>Contraseña</label>
+            <input type="password" id="loginPass" required>
+
+            <button class="btn-login" type="submit">Acceder</button>
+        </form>
+
+        <p class="login-msg" id="loginMsg"></p>
+
+        <p class="small">
+            ¿No tienes cuenta?
+            <a href="registro.html">Crear cuenta</a>
+        </p>
+    </div>
+</div>
+
+<script src="js/login.js"></script>
+</body>
+</html>
